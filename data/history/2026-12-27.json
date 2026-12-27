@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "timeline": {
-    "last_updated": "2026-12-26T14:35:28.768243",
+    "last_updated": "2026-12-27T03:39:38.881204",
     "events": [
       {
         "date": "2026-06-01",
@@ -81,7 +81,7 @@
     ]
   },
   "indicators": {
-    "last_updated": "2026-12-26T14:35:28.761930",
+    "last_updated": "2026-12-27T03:39:38.880379",
     "indicators": {
       "gdp": {
         "name": "GDP同比增速",
